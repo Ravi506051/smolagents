@@ -1,3 +1,29 @@
+<!-- Portfolio overview added by Ravi506051. The upstream project and its maintainers retain authorship of the original software and documentation. -->
+
+# Small, model-agnostic AI agents
+
+> **Portfolio fork by [@Ravi506051](https://github.com/Ravi506051).** This repository is a fork of [huggingface/smolagents](https://github.com/huggingface/smolagents); the upstream maintainers remain the authors of the original project. See the upstream repository and its license before use.
+
+## About this portfolio fork
+
+Build tool-using AI agents with a compact Python library, including code agents and integrations for multiple model providers.
+
+### What it offers
+
+- Lightweight agent abstractions
+- Tool use and code-agent workflows
+- Model-provider flexibility; sandbox code execution for safer experiments
+
+### Project links
+
+- **This fork:** https://github.com/Ravi506051/smolagents
+- **Canonical upstream:** https://github.com/huggingface/smolagents
+- **License:** See the `LICENSE` file in this repository and the upstream license terms.
+
+This fork preserves the upstream project files and documentation below. The overview above is for portfolio navigation; it does not claim that the underlying project was independently authored or modified here.
+
+---
+
 <!---
 Copyright 2024 The HuggingFace Team. All rights reserved.
 
